@@ -1,2 +1,2 @@
 # Overclocked TSA Game
-Hosted on Github pages as static webpage
+Hosted on Github pages as static webpage.
